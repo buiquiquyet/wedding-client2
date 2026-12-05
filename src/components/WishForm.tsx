@@ -4,11 +4,11 @@ import { Heart, Send, Loader2, CheckCircle2 } from "lucide-react";
 import { wishService } from "../services/wish.service";
 
 type WishFormProps = {
-  guestSlug?: string;
+  guestName?: string;
   onWishSent?: () => void;
 };
 
-export default function WishForm({ guestSlug, onWishSent }: WishFormProps) {
+export default function WishForm({ guestName, onWishSent }: WishFormProps) {
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
@@ -30,7 +30,7 @@ export default function WishForm({ guestSlug, onWishSent }: WishFormProps) {
 
       // Có slug thì lấy tên khách theo slug.
       // Không có slug thì Backend tự mặc định tên là "Bạn".
-      await wishService.create(guestSlug, message.trim());
+      await wishService.create(guestName, message.trim());
 
       setMessage("");
       setSuccess(true);

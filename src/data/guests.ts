@@ -31,7 +31,7 @@ export function getGuestName(slug?: string, guestName?: string): string {
  */
 export function createGuestLink(slug: string): string {
   const baseUrl = window.location.origin;
-  const route = "/vantuyenthudiuwedding";
+  const route = "/vantuyenthudieuwedding";
 
   if (!slug?.trim()) {
     return `${baseUrl}${route}`;

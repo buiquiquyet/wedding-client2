@@ -242,21 +242,33 @@ function EnvelopeCover({
           initial={reduceMotion ? false : { opacity: 0, y: -18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.25, duration: 0.9 }}
-          className="absolute left-2 right-2 top-[12%] z-10 text-center text-white"
+          className="
+    absolute
+    left-3 right-3
+    top-[8%]
+    z-10
+    flex
+    flex-col
+    items-center
+    text-center
+    text-white
+  "
         >
           <p className="font-serif text-[clamp(19px,2.1vw,34px)] font-normal tracking-[0.015em] drop-shadow-md">
             TRÂN TRỌNG KÍNH MỜI
           </p>
+
           <p
             className="
-    mt-5
+    mt-4
     mx-auto
     w-full
     max-w-[320px]
     px-3
     font-['Great_Vibes']
-    text-[clamp(32px,7.5vw,46px)]
-    leading-[1.5]
+    text-[32px]
+    lg:text-[32px]
+    leading-[1.35]
     tracking-[1px]
     break-words
     whitespace-normal
@@ -276,7 +288,14 @@ function EnvelopeCover({
             duration: 1,
             ease: [0.22, 1, 0.36, 1],
           }}
-          className="absolute left-[8%] top-[38%] z-10 w-[84%]"
+          className="
+  absolute
+  left-[8%]
+  top-[42%]
+  z-10
+  w-[84%]
+  sm:top-[40%]
+"
         >
           <motion.button
             type="button"
@@ -768,13 +787,13 @@ function InvitationCardSection() {
                   Bữa tiệc thân mật
                 </h3>
 
-                <p className="font-wedding-script text-[28px]">nhà trai</p>
+                <p className="font-wedding-script text-[28px]">nhà gái</p>
 
                 {/* Thời gian */}
                 <div className="mt-8 text-[12px] uppercase leading-5">
                   Được tổ chức vào lúc
                   <br />
-                  11:00, Chủ Nhật
+                  18:00, THỨ BẢY
                 </div>
 
                 {/* Ngày tháng */}
@@ -783,7 +802,7 @@ function InvitationCardSection() {
 
                   <p className="text-[11px] uppercase">Tháng 12</p>
 
-                  <p className="text-5xl font-light">20</p>
+                  <p className="text-5xl font-light">19</p>
 
                   <p className="text-[11px] uppercase">Năm 2026</p>
 
@@ -791,21 +810,21 @@ function InvitationCardSection() {
                 </div>
 
                 <p className="text-[11px] italic text-[#78845B]">
-                  (Tức ngày 12 tháng 11 năm Bính Ngọ)
+                  (Tức ngày 11 tháng 11 năm Bính Ngọ)
                 </p>
 
                 {/* Địa điểm */}
                 <div className="mt-7">
-                  <h4 className="text-[14px] font-semibold">TƯ GIA NHÀ TRAI</h4>
+                  <h4 className="text-[14px] font-semibold">TƯ GIA NHÀ GÁI</h4>
 
                   <p className="mt-1 text-[12px] leading-5">
-                    175 Phố Cuối - Xã Gia Lộc,
+                    Yên Định - Hải Hậu,
                     <br />
-                    TP.Hải Phòng
+                    TP.Ninh Bình
                   </p>
 
                   <motion.a
-                    href="https://redirect.zalo.me/v3/verifyv2/pc?token=OcBnnTfmLmjc2_30t1PLP606xgtP5LLdP0Rkf38&continue=https%3A%2F%2Fmaps.app.goo.gl%2F9tWxuv5JG8kqvWUw7%3Fg_st%3Diz"
+                    href="https://maps.app.goo.gl/gBBfzkKDCxkA5eYp6?g_st=ic"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-3 flex flex-col items-center"
@@ -853,7 +872,7 @@ function InvitationCardSection() {
               <div className="relative z-10 px-10 pb-14 pt-24 text-center font-serif text-[#59633D]">
                 {/* Tiêu đề tiệc */}
                 <h3 className="font-wedding-script text-[30px] leading-tight">
-                  Lễ vu quy
+                  Lễ thành hôn
                 </h3>
 
                 <p className="font-wedding-script text-[28px]">nhà trai</p>
@@ -944,7 +963,7 @@ function InvitationCardSection() {
 function TimelineSection() {
   const events = [
     {
-      time: "9:00",
+      time: "7:00",
       title: "ĐÓN KHÁCH",
       image: "/images/camera.png",
       imageSide: "left",
@@ -952,7 +971,7 @@ function TimelineSection() {
     },
     {
       time: "10:30",
-      title: "LỄ VU QUY",
+      title: "LỄ THÀNH HÔN",
       image: "/images/ring.png",
       imageSide: "right",
       textSide: "left",
@@ -1093,11 +1112,11 @@ function WeddingGiftSection() {
 
   const giftAccounts = [
     {
-      role: "Chú Rể",
-      name: "BUI VAN TUYEN",
-      bank: "ViettinBank",
-      account: "100872460631",
-      image: "/images/qr.jpg",
+      role: "Cô Dâu",
+      name: "PHAM THI THU DIEU",
+      bank: "TECHCOMBANK",
+      account: "1093 4915 7690 15",
+      image: "/images/qr2.png",
     },
   ];
 
@@ -1400,7 +1419,7 @@ function WeddingCalendarSection() {
   );
 }
 
-function InvitationContent({ guestSlug }: { guestSlug: string | undefined }) {
+function InvitationContent({ guestName }: { guestName: string | undefined }) {
   const [wishRefreshKey, setWishRefreshKey] = useState(0);
 
   const photos = [
@@ -1656,7 +1675,7 @@ function InvitationContent({ guestSlug }: { guestSlug: string | undefined }) {
       ========================================= */}
       <WishList refreshKey={wishRefreshKey} />
       <WishForm
-        guestSlug={guestSlug}
+        guestName={guestName}
         onWishSent={() => setWishRefreshKey((prev) => prev + 1)}
       />
 
@@ -1711,39 +1730,8 @@ function InvitationContent({ guestSlug }: { guestSlug: string | undefined }) {
 export default function InvitationPage() {
   const { guestSlug } = useParams();
 
-  const [guestName, setGuestName] = useState("Bạn");
+  const guestName = guestSlug ? decodeURIComponent(guestSlug) : "Bạn";
 
-  useEffect(() => {
-    let isMounted = true;
-
-    const fetchGuest = async () => {
-      // Không có slug thì mặc định là Bạn
-      if (!guestSlug) {
-        setGuestName("Bạn");
-        return;
-      }
-
-      try {
-        const response = await guestService.getBySlug(guestSlug);
-
-        if (isMounted) {
-          setGuestName(response.data.name || "Bạn");
-        }
-      } catch (error) {
-        console.error("Không thể lấy thông tin khách mời:", error);
-
-        if (isMounted) {
-          setGuestName("Bạn");
-        }
-      }
-    };
-
-    fetchGuest();
-
-    return () => {
-      isMounted = false;
-    };
-  }, [guestSlug]);
   const [opened, setOpened] = useState(false);
   const musicRef = useRef<MusicPlayerRef>(null);
 
@@ -1765,7 +1753,7 @@ export default function InvitationPage() {
             className="relative min-h-screen bg-[#F8F7F1]"
           >
             <FallingHearts />
-            <InvitationContent guestSlug={guestSlug} />
+            <InvitationContent guestName={guestName} />
           </motion.div>
         )}
       </AnimatePresence>

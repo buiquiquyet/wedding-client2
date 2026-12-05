@@ -39,10 +39,10 @@ const request = async <T>(
 
 export const wishService = {
   // Khách gửi lời chúc
-  create: async (slug: string | undefined, message: string) =>
+  create: async (guestName: string | undefined, message: string) =>
     request<Wish>("/wishes", {
       method: "POST",
-      body: JSON.stringify({ slug, message }),
+      body: JSON.stringify({ guestName, message }),
     }),
 
   // Admin lấy danh sách

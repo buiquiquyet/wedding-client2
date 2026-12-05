@@ -117,7 +117,11 @@ export default function GuestManagement() {
 
   const handleCopy = async (guest: Guest) => {
     try {
-      await navigator.clipboard.writeText(guest.invitationUrl);
+      const invitationUrl = `${window.location.origin}/vantuyenthudiuwedding/${encodeURIComponent(
+        guest.name.trim(),
+      )}`;
+
+      await navigator.clipboard.writeText(invitationUrl);
 
       setCopiedId(guest._id);
 

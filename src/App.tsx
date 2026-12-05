@@ -9,14 +9,14 @@ export default function App() {
       {/* Trang chủ */}
       <Route
         path="/"
-        element={<Navigate to="/vantuyenthudiuwedding" replace />}
+        element={<Navigate to="/vantuyenthudieuwedding" replace />}
       />
 
       {/* Thiệp cưới */}
-      <Route path="/vantuyenthudiuwedding" element={<InvitationPage />} />
+      <Route path="/vantuyenthudieuwedding" element={<InvitationPage />} />
 
       <Route
-        path="/vantuyenthudiuwedding/:guestSlug"
+        path="/vantuyenthudieuwedding/:guestSlug"
         element={<InvitationPage />}
       />
 
@@ -31,7 +31,7 @@ export default function App() {
       {/* Không tìm thấy trang */}
       <Route
         path="*"
-        element={<Navigate to="/vantuyenthudiuwedding" replace />}
+        element={<Navigate to="/vantuyenthudieuwedding" replace />}
       />
     </Routes>
   );

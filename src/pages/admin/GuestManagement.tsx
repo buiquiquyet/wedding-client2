@@ -117,7 +117,7 @@ export default function GuestManagement() {
 
   const handleCopy = async (guest: Guest) => {
     try {
-      const invitationUrl = `${window.location.origin}/vantuyenthudiuwedding/${encodeURIComponent(
+      const invitationUrl = `${window.location.origin}/vantuyenthudieuwedding/${encodeURIComponent(
         guest.name.trim(),
       )}`;
 
